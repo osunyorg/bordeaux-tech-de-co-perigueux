@@ -45,10 +45,10 @@ design:
     offcanvas: false
 
 has:
-  administrators: 
+  administrators: true
   authors: false
-  researchers: 
-  teachers: 
+  researchers: false
+  teachers: false
 
 position: 10
 weight: 10
@@ -57,6 +57,18 @@ translationKey: communication-website-page-9910db90-ab4a-4974-b0d1-c2da56896eef
 
 
 
+children:
+  - "administrators/_index.html"
+  - "teachers/_index.html"
+child_pages:
+  - permalink: "/personnes/equipe-administrative/"
+    path: "/administrators"
+    slug: "equipe-administrative"
+    file: "content/fr/administrators/_index.html"
+  - permalink: "/personnes/equipe-pedagogique/"
+    path: "/teachers"
+    slug: "equipe-pedagogique"
+    file: "content/fr/teachers/_index.html"
 
 
 header_cta:
