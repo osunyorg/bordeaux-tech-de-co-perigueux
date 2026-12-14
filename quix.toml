@@ -14,3 +14,7 @@ for = ["**/*.png", "**/*.jpg", "**/*.jpeg", "**/*.gif", "**/*.webp"]
 [headers.values]
 Cache-Control = "max-age=31536000, no-transform, public"
 
+[[redirects]]
+from = "/la-formation/parcours-sme-strategie-de-marque-et-evenementiel/index.html"
+to = "/la-formation/parcours-sme/"
+

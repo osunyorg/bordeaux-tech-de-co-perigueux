@@ -1,8 +1,146 @@
 ---
 title: Menu principal
 items:
-- title: Actualités
-  slug: actualites
+- title: A propos
+  slug: a-propos
+  target: "/a-propos/"
+  kind: page
+  new_tab: false
+  children:
+  - title: Découvrez la formation Tech de Co
+    slug: decouvrez-la-formation-tech-de-co
+    target: "/a-propos/decouvrez-la-formation-tech-de-co/"
+    kind: page
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/pages/a-propos/decouvrez-la-formation-tech-de-co"
+    file: content/fr/pages/a-propos/decouvrez-la-formation-tech-de-co/_index.html
+  - title: Nos valeurs
+    slug: nos-valeurs
+    target: "/a-propos/nos-valeurs/"
+    kind: page
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/pages/a-propos/nos-valeurs"
+    file: content/fr/pages/a-propos/nos-valeurs/_index.html
+  - title: " L'équipe enseignante"
+    slug: l-equipe-enseignante
+    target: "/a-propos/lequipe-enseignante/"
+    kind: page
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/pages/a-propos/lequipe-enseignante"
+    file: content/fr/pages/a-propos/lequipe-enseignante/_index.html
+  - title: La vie étudiante sur le Campus Périgord
+    slug: la-vie-etudiante-sur-le-campus-perigord
+    target: "/a-propos/la-vie-etudiante-sur-le-campus-perigord/"
+    kind: page
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/pages/a-propos/la-vie-etudiante-sur-le-campus-perigord"
+    file: content/fr/pages/a-propos/la-vie-etudiante-sur-le-campus-perigord/_index.html
+  - title: Liens utiles
+    slug: liens-utiles
+    target: "/a-propos/liens-utiles/"
+    kind: page
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/pages/a-propos/liens-utiles"
+    file: content/fr/pages/a-propos/liens-utiles/_index.html
+  descendants_targets:
+  - "/a-propos/decouvrez-la-formation-tech-de-co/"
+  - "/a-propos/la-vie-etudiante-sur-le-campus-perigord/"
+  - "/a-propos/lequipe-enseignante/"
+  - "/a-propos/liens-utiles/"
+  - "/a-propos/nos-valeurs/"
+  path: "/pages/a-propos"
+  file: content/fr/pages/a-propos/_index.html
+- title: La formation
+  slug: la-formation
+  target: "/la-formation/"
+  kind: page
+  new_tab: false
+  children:
+  - title: " Parcours SME : Stratégie de marque et événementiel"
+    slug: parcours-sme-strategie-de-marque-et-evenementiel
+    target: "/la-formation/parcours-sme/"
+    kind: page
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/pages/la-formation/parcours-sme"
+    file: content/fr/pages/la-formation/parcours-sme/_index.html
+  - title: 'Parcours BDMRC: Développez vos compétences en gestion de la relation client'
+    slug: parcours-bdmrc-developpez-vos-competences-en-gestion-de-la-relation-client
+    target: "/la-formation/parcours-bdmrc/"
+    kind: page
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/pages/la-formation/parcours-bdmrc"
+    file: content/fr/pages/la-formation/parcours-bdmrc/_index.html
+  - title: Entreprises
+    slug: entreprises
+    target: "/la-formation/entreprises/"
+    kind: page
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/pages/la-formation/entreprises"
+    file: content/fr/pages/la-formation/entreprises/_index.html
+  - title: Le tutorat et la construction du projet
+    slug: le-tutorat-et-la-construction-du-projet
+    target: "/la-formation/le-tutorat-et-la-construction-du-projet/"
+    kind: page
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/pages/la-formation/le-tutorat-et-la-construction-du-projet"
+    file: content/fr/pages/la-formation/le-tutorat-et-la-construction-du-projet/_index.html
+  - title: Etudes à l'étranger
+    slug: etudes-a-l-etranger
+    target: "/la-formation/etudes-a-letranger/"
+    kind: page
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/pages/la-formation/etudes-a-letranger"
+    file: content/fr/pages/la-formation/etudes-a-letranger/_index.html
+  - title: Les projets tutorés
+    slug: les-projets-tutores
+    target: "/la-formation/les-projets-tutores/"
+    kind: page
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/pages/la-formation/les-projets-tutores"
+    file: content/fr/pages/la-formation/les-projets-tutores/_index.html
+  - title: Candidater
+    slug: candidater
+    target: "/la-formation/candidater/"
+    kind: page
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/pages/la-formation/candidater"
+    file: content/fr/pages/la-formation/candidater/_index.html
+  descendants_targets:
+  - "/la-formation/candidater/"
+  - "/la-formation/entreprises/"
+  - "/la-formation/etudes-a-letranger/"
+  - "/la-formation/le-tutorat-et-la-construction-du-projet/"
+  - "/la-formation/les-projets-tutores/"
+  - "/la-formation/parcours-bdmrc/"
+  - "/la-formation/parcours-sme/"
+  path: "/pages/la-formation"
+  file: content/fr/pages/la-formation/_index.html
+- title: Blog
+  slug: blog
   target: "/actualites/"
   kind: page
   new_tab: false
@@ -10,58 +148,13 @@ items:
   descendants_targets: []
   path: "/posts"
   file: content/fr/posts/_index.html
-- title: Agenda
-  slug: agenda
-  target: "/agenda/"
+- title: Contactez-nous
+  slug: contactez-nous
+  target: "/contactez-nous/"
   kind: page
   new_tab: false
   children: []
   descendants_targets: []
-  path: "/events"
-  file: content/fr/events/_index.html
-- title: Organisations
-  slug: organisations
-  target: "/organisations/"
-  kind: page
-  new_tab: false
-  children: []
-  descendants_targets: []
-  path: "/organizations"
-  file: content/fr/organizations/_index.html
-- title: Personnes
-  slug: personnes
-  target: "/personnes/"
-  kind: page
-  new_tab: false
-  children: []
-  descendants_targets: []
-  path: "/persons"
-  file: content/fr/persons/_index.html
-- title: Expositions
-  slug: expositions
-  target: "/expositions/"
-  kind: page
-  new_tab: false
-  children: []
-  descendants_targets: []
-  path: "/exhibitions"
-  file: content/fr/exhibitions/_index.html
-- title: Fichiers
-  slug: fichiers
-  target: "/fichiers/"
-  kind: page
-  new_tab: false
-  children: []
-  descendants_targets: []
-  path: "/files"
-  file: content/fr/files/_index.html
-- title: Offres d'emploi
-  slug: offres-d-emploi
-  target: "/offres-d-emploi/"
-  kind: page
-  new_tab: false
-  children: []
-  descendants_targets: []
-  path: "/jobs"
-  file: content/fr/jobs/_index.html
+  path: "/pages/contactez-nous"
+  file: content/fr/pages/contactez-nous/_index.html
 
