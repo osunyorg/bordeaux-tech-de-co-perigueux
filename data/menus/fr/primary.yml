@@ -66,8 +66,8 @@ items:
   kind: page
   new_tab: false
   children:
-  - title: Présentation
-    slug: presentation
+  - title: Techniques de commercialisation Périgueux
+    slug: techniques-de-commercialisation-perigueux
     target: "/formations/tc-p/"
     kind: program
     new_tab: false
