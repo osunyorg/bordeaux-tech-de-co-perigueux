@@ -66,6 +66,15 @@ items:
   kind: page
   new_tab: false
   children:
+  - title: Présentation
+    slug: presentation
+    target: "/formations/tc-p/"
+    kind: program
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/programs/tc-p"
+    file: content/fr/programs/tc-p/_index.html
   - title: " Parcours SME : Stratégie de marque et événementiel"
     slug: parcours-sme-strategie-de-marque-et-evenementiel
     target: "/la-formation/parcours-sme/"
@@ -130,6 +139,7 @@ items:
     path: "/pages/la-formation/candidater"
     file: content/fr/pages/la-formation/candidater/_index.html
   descendants_targets:
+  - "/formations/tc-p/"
   - "/la-formation/candidater/"
   - "/la-formation/entreprises/"
   - "/la-formation/etudes-a-letranger/"
