@@ -9,13 +9,13 @@ items:
   children:
   - title: Découvrez la formation Tech de Co
     slug: decouvrez-la-formation-tech-de-co
-    target: "/a-propos/decouvrez-la-formation-tech-de-co/"
+    target: "/a-propos/a-propos-de-nous/"
     kind: page
     new_tab: false
     children: []
     descendants_targets: []
-    path: "/pages/a-propos/decouvrez-la-formation-tech-de-co"
-    file: content/fr/pages/a-propos/decouvrez-la-formation-tech-de-co/_index.html
+    path: "/pages/a-propos/a-propos-de-nous"
+    file: content/fr/pages/a-propos/a-propos-de-nous/_index.html
   - title: Nos valeurs
     slug: nos-valeurs
     target: "/a-propos/nos-valeurs/"
@@ -53,7 +53,7 @@ items:
     path: "/pages/a-propos/liens-utiles"
     file: content/fr/pages/a-propos/liens-utiles/_index.html
   descendants_targets:
-  - "/a-propos/decouvrez-la-formation-tech-de-co/"
+  - "/a-propos/a-propos-de-nous/"
   - "/a-propos/la-vie-etudiante-sur-le-campus-perigord/"
   - "/a-propos/lequipe-enseignante/"
   - "/a-propos/liens-utiles/"

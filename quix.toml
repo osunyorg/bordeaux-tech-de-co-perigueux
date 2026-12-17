@@ -19,6 +19,10 @@ from = "/la-formation/parcours-sme-strategie-de-marque-et-evenementiel/index.htm
 to = "/la-formation/parcours-sme/"
 
 [[redirects]]
+from = "/a-propos/decouvrez-la-formation-tech-de-co/index.html"
+to = "/a-propos/a-propos-de-nous/"
+
+[[redirects]]
 from = "/test-alain-pierre/index.html"
 to = "/test-page-non-validee-mais-publiee/"
 
