@@ -19,6 +19,10 @@ from = "/la-formation/parcours-sme-strategie-de-marque-et-evenementiel/index.htm
 to = "/la-formation/parcours-sme/"
 
 [[redirects]]
+from = "/a-propos/nos-valeurs/index.html"
+to = "/a-propos/nos-cinq-valeurs/"
+
+[[redirects]]
 from = "/a-propos/decouvrez-la-formation-tech-de-co/index.html"
 to = "/a-propos/a-propos-de-nous/"
 

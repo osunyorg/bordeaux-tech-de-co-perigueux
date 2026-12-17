@@ -18,13 +18,13 @@ items:
     file: content/fr/pages/a-propos/a-propos-de-nous/_index.html
   - title: Nos valeurs
     slug: nos-valeurs
-    target: "/a-propos/nos-valeurs/"
+    target: "/a-propos/nos-cinq-valeurs/"
     kind: page
     new_tab: false
     children: []
     descendants_targets: []
-    path: "/pages/a-propos/nos-valeurs"
-    file: content/fr/pages/a-propos/nos-valeurs/_index.html
+    path: "/pages/a-propos/nos-cinq-valeurs"
+    file: content/fr/pages/a-propos/nos-cinq-valeurs/_index.html
   - title: " L'équipe enseignante"
     slug: l-equipe-enseignante
     target: "/a-propos/lequipe-enseignante/"
@@ -57,7 +57,7 @@ items:
   - "/a-propos/la-vie-etudiante-sur-le-campus-perigord/"
   - "/a-propos/lequipe-enseignante/"
   - "/a-propos/liens-utiles/"
-  - "/a-propos/nos-valeurs/"
+  - "/a-propos/nos-cinq-valeurs/"
   path: "/pages/a-propos"
   file: content/fr/pages/a-propos/_index.html
 - title: La formation
