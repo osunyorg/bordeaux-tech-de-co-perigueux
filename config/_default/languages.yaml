@@ -9,6 +9,32 @@ fr:
   buildFuture: true
   params:
     contact_details:
+      social_networks:
+        facebook:
+          label: >-
+            techdecoperigueux24
+          value: >-
+            https://www.facebook.com/techdecoperigueux24
+        instagram:
+          label: >-
+            tcperigueux
+          value: >-
+            https://instagram.com/tcperigueux
+        linkedin:
+          label: >-
+            linkedin.comschooltech-de-co-perigueux
+          value: >-
+            https://www.linkedin.com/school/tech-de-co-perigueux/
+        tiktok:
+          label: >-
+            tcperigueux
+          value: >-
+            https://www.tiktok.com/@tcperigueux
+        youtube:
+          label: >-
+            techdecoperigueux
+          value: >-
+            https://www.youtube.com/@techdecoperigueux
 
   taxonomies:
     administrator: administrators
