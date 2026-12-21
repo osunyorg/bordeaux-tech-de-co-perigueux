@@ -43,20 +43,10 @@ items:
     descendants_targets: []
     path: "/pages/a-propos/la-vie-etudiante-sur-le-campus-perigord"
     file: content/fr/pages/a-propos/la-vie-etudiante-sur-le-campus-perigord/_index.html
-  - title: Liens utiles
-    slug: liens-utiles
-    target: "/a-propos/liens-utiles/"
-    kind: page
-    new_tab: false
-    children: []
-    descendants_targets: []
-    path: "/pages/a-propos/liens-utiles"
-    file: content/fr/pages/a-propos/liens-utiles/_index.html
   descendants_targets:
   - "/a-propos/a-propos-de-nous/"
   - "/a-propos/la-vie-etudiante-sur-le-campus-perigord/"
   - "/a-propos/lequipe-enseignante/"
-  - "/a-propos/liens-utiles/"
   - "/a-propos/nos-cinq-valeurs/"
   path: "/pages/a-propos"
   file: content/fr/pages/a-propos/_index.html
