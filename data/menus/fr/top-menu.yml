@@ -1,0 +1,11 @@
+---
+title: Top menu
+items:
+- title: INTRANET PÉRIGUEUX
+  slug: intranet-perigueux
+  target: https://intranet.perigueux.u-bordeaux.fr/
+  kind: url
+  new_tab: true
+  children: []
+  descendants_targets: []
+
