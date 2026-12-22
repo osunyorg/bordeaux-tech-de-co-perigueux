@@ -65,15 +65,6 @@ items:
     descendants_targets: []
     path: "/programs/tc-p"
     file: content/fr/programs/tc-p/_index.html
-  - title: " Parcours SME : Stratégie de marque et événementiel"
-    slug: parcours-sme-strategie-de-marque-et-evenementiel
-    target: "/la-formation/parcours-sme/"
-    kind: page
-    new_tab: false
-    children: []
-    descendants_targets: []
-    path: "/pages/la-formation/parcours-sme"
-    file: content/fr/pages/la-formation/parcours-sme/_index.html
   - title: 'Parcours DCMRC: Développement commercial et management de la relation
       client'
     slug: parcours-dcmrc-developpement-commercial-et-management-de-la-relation-client
@@ -84,6 +75,15 @@ items:
     descendants_targets: []
     path: "/pages/la-formation/parcours-dcmrc"
     file: content/fr/pages/la-formation/parcours-dcmrc/_index.html
+  - title: " Parcours SME : Stratégie de marque et événementiel"
+    slug: parcours-sme-strategie-de-marque-et-evenementiel
+    target: "/la-formation/parcours-sme/"
+    kind: page
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/pages/la-formation/parcours-sme"
+    file: content/fr/pages/la-formation/parcours-sme/_index.html
   - title: Entreprises
     slug: entreprises
     target: "/la-formation/entreprises/"
