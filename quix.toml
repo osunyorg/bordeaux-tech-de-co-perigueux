@@ -27,6 +27,10 @@ from = "/la-formation/parcours-bdmrc/index.html"
 to = "/la-formation/parcours-dcmrc/"
 
 [[redirects]]
+from = "/la-formation/entreprises/index.html"
+to = "/entreprises/"
+
+[[redirects]]
 from = "/a-propos/decouvrez-la-formation-tech-de-co/index.html"
 to = "/a-propos/a-propos-de-nous/"
 

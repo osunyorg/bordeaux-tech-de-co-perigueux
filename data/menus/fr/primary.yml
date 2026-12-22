@@ -84,15 +84,6 @@ items:
     descendants_targets: []
     path: "/pages/la-formation/parcours-sme"
     file: content/fr/pages/la-formation/parcours-sme/_index.html
-  - title: Entreprises
-    slug: entreprises
-    target: "/la-formation/entreprises/"
-    kind: page
-    new_tab: false
-    children: []
-    descendants_targets: []
-    path: "/pages/la-formation/entreprises"
-    file: content/fr/pages/la-formation/entreprises/_index.html
   - title: Le tutorat et la construction du projet
     slug: le-tutorat-et-la-construction-du-projet
     target: "/la-formation/le-tutorat-et-la-construction-du-projet/"
@@ -132,7 +123,6 @@ items:
   descendants_targets:
   - "/formations/tc-p/"
   - "/la-formation/candidater/"
-  - "/la-formation/entreprises/"
   - "/la-formation/etudes-a-letranger/"
   - "/la-formation/le-tutorat-et-la-construction-du-projet/"
   - "/la-formation/les-projets-tutores/"
@@ -140,6 +130,15 @@ items:
   - "/la-formation/parcours-sme/"
   path: "/pages/la-formation"
   file: content/fr/pages/la-formation/_index.html
+- title: Entreprises
+  slug: entreprises
+  target: "/entreprises/"
+  kind: page
+  new_tab: false
+  children: []
+  descendants_targets: []
+  path: "/pages/entreprises"
+  file: content/fr/pages/entreprises/_index.html
 - title: Blog
   slug: blog
   target: "/actualites/"
