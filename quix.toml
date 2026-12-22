@@ -23,6 +23,10 @@ from = "/a-propos/nos-valeurs/index.html"
 to = "/a-propos/nos-cinq-valeurs/"
 
 [[redirects]]
+from = "/la-formation/parcours-bdmrc/index.html"
+to = "/la-formation/parcours-dcmrc/"
+
+[[redirects]]
 from = "/a-propos/decouvrez-la-formation-tech-de-co/index.html"
 to = "/a-propos/a-propos-de-nous/"
 

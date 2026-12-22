@@ -74,15 +74,16 @@ items:
     descendants_targets: []
     path: "/pages/la-formation/parcours-sme"
     file: content/fr/pages/la-formation/parcours-sme/_index.html
-  - title: 'Parcours BDMRC: Développez vos compétences en gestion de la relation client'
-    slug: parcours-bdmrc-developpez-vos-competences-en-gestion-de-la-relation-client
-    target: "/la-formation/parcours-bdmrc/"
+  - title: 'Parcours DCMRC: Développement commercial et management de la relation
+      client'
+    slug: parcours-dcmrc-developpement-commercial-et-management-de-la-relation-client
+    target: "/la-formation/parcours-dcmrc/"
     kind: page
     new_tab: false
     children: []
     descendants_targets: []
-    path: "/pages/la-formation/parcours-bdmrc"
-    file: content/fr/pages/la-formation/parcours-bdmrc/_index.html
+    path: "/pages/la-formation/parcours-dcmrc"
+    file: content/fr/pages/la-formation/parcours-dcmrc/_index.html
   - title: Entreprises
     slug: entreprises
     target: "/la-formation/entreprises/"
@@ -135,7 +136,7 @@ items:
   - "/la-formation/etudes-a-letranger/"
   - "/la-formation/le-tutorat-et-la-construction-du-projet/"
   - "/la-formation/les-projets-tutores/"
-  - "/la-formation/parcours-bdmrc/"
+  - "/la-formation/parcours-dcmrc/"
   - "/la-formation/parcours-sme/"
   path: "/pages/la-formation"
   file: content/fr/pages/la-formation/_index.html
