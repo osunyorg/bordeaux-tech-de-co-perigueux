@@ -31,6 +31,10 @@ from = "/la-formation/entreprises/index.html"
 to = "/entreprises/"
 
 [[redirects]]
+from = "/personnes/vincent-didier/index.html"
+to = "/personnes/didier-vincent/"
+
+[[redirects]]
 from = "/a-propos/decouvrez-la-formation-tech-de-co/index.html"
 to = "/a-propos/a-propos-de-nous/"
 
