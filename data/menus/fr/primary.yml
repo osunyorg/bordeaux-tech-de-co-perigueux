@@ -25,6 +25,15 @@ items:
     descendants_targets: []
     path: "/pages/a-propos/nos-cinq-valeurs"
     file: content/fr/pages/a-propos/nos-cinq-valeurs/_index.html
+  - title: Le tutorat et la construction du projet
+    slug: le-tutorat-et-la-construction-du-projet
+    target: "/a-propos/le-tutorat-et-la-construction-du-projet/"
+    kind: page
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/pages/a-propos/le-tutorat-et-la-construction-du-projet"
+    file: content/fr/pages/a-propos/le-tutorat-et-la-construction-du-projet/_index.html
   - title: " L'équipe enseignante"
     slug: l-equipe-enseignante
     target: "/a-propos/lequipe-enseignante/"
@@ -46,6 +55,7 @@ items:
   descendants_targets:
   - "/a-propos/a-propos-de-nous/"
   - "/a-propos/la-vie-etudiante-sur-le-campus-perigord/"
+  - "/a-propos/le-tutorat-et-la-construction-du-projet/"
   - "/a-propos/lequipe-enseignante/"
   - "/a-propos/nos-cinq-valeurs/"
   path: "/pages/a-propos"
@@ -84,24 +94,6 @@ items:
     descendants_targets: []
     path: "/pages/la-formation/parcours-sme"
     file: content/fr/pages/la-formation/parcours-sme/_index.html
-  - title: Le tutorat et la construction du projet
-    slug: le-tutorat-et-la-construction-du-projet
-    target: "/la-formation/le-tutorat-et-la-construction-du-projet/"
-    kind: page
-    new_tab: false
-    children: []
-    descendants_targets: []
-    path: "/pages/la-formation/le-tutorat-et-la-construction-du-projet"
-    file: content/fr/pages/la-formation/le-tutorat-et-la-construction-du-projet/_index.html
-  - title: Etudes à l'étranger
-    slug: etudes-a-l-etranger
-    target: "/la-formation/etudes-a-letranger/"
-    kind: page
-    new_tab: false
-    children: []
-    descendants_targets: []
-    path: "/pages/la-formation/etudes-a-letranger"
-    file: content/fr/pages/la-formation/etudes-a-letranger/_index.html
   - title: Les projets tutorés
     slug: les-projets-tutores
     target: "/la-formation/les-projets-tutores/"
@@ -111,6 +103,15 @@ items:
     descendants_targets: []
     path: "/pages/la-formation/les-projets-tutores"
     file: content/fr/pages/la-formation/les-projets-tutores/_index.html
+  - title: Etudes à l'étranger
+    slug: etudes-a-l-etranger
+    target: "/la-formation/etudes-a-letranger/"
+    kind: page
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/pages/la-formation/etudes-a-letranger"
+    file: content/fr/pages/la-formation/etudes-a-letranger/_index.html
   - title: Candidater
     slug: candidater
     target: "/la-formation/candidater/"
@@ -124,7 +125,6 @@ items:
   - "/formations/tc-p/"
   - "/la-formation/candidater/"
   - "/la-formation/etudes-a-letranger/"
-  - "/la-formation/le-tutorat-et-la-construction-du-projet/"
   - "/la-formation/les-projets-tutores/"
   - "/la-formation/parcours-dcmrc/"
   - "/la-formation/parcours-sme/"

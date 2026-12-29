@@ -27,6 +27,10 @@ from = "/la-formation/parcours-bdmrc/index.html"
 to = "/la-formation/parcours-dcmrc/"
 
 [[redirects]]
+from = "/la-formation/le-tutorat-et-la-construction-du-projet/index.html"
+to = "/a-propos/le-tutorat-et-la-construction-du-projet/"
+
+[[redirects]]
 from = "/la-formation/entreprises/index.html"
 to = "/entreprises/"
 
